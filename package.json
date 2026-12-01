@@ -1,22 +1,29 @@
 {
   "name": "book-a-doctor-backend",
   "version": "1.0.0",
-  "description": "Backend REST API for Book A Doctor Application",
-  "main": "src/server.js",
+  "description": "Backend API for Book a Doctor Online Doctor Appointment Booking System",
+  "main": "server.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "nodemon src/server.js"
+    "start": "node server.js",
+    "dev": "node server.js"
   },
+  "keywords": [
+    "doctor",
+    "appointment",
+    "mern",
+    "healthcare",
+    "express"
+  ],
+  "author": "Book a Doctor",
+  "license": "ISC",
   "dependencies": {
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
-    "express": "^4.19.2",
+    "express": "^4.21.1",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.3.1",
+    "mongoose": "^8.8.0",
     "multer": "^1.4.5-lts.1"
-  },
-  "devDependencies": {
-    "nodemon": "^3.1.0"
   }
 }
+
