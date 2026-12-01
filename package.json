@@ -1,29 +1,25 @@
 {
-  "name": "book-a-doctor-backend",
+  "name": "book-a-doctor-frontend",
+  "private": true,
   "version": "1.0.0",
-  "description": "Backend API for Book a Doctor Online Doctor Appointment Booking System",
-  "main": "server.js",
+  "type": "module",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "dev": "vite --port 3000 --host",
+    "start": "vite --port 3000 --host",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "keywords": [
-    "doctor",
-    "appointment",
-    "mern",
-    "healthcare",
-    "express"
-  ],
-  "author": "Book a Doctor",
-  "license": "ISC",
   "dependencies": {
-    "bcryptjs": "^2.4.3",
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
-    "express": "^4.21.1",
-    "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.8.0",
-    "multer": "^1.4.5-lts.1"
+    "axios": "^1.7.7",
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.11.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^5.4.10"
   }
 }
 
